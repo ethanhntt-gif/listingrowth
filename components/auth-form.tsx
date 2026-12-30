@@ -75,6 +75,7 @@ export function AuthForm({ mode }: { mode: Mode }) {
       {error && <p className="form-message form-error" role="alert">{error}</p>}
       {message && <p className="form-message form-success" role="status">{message}</p>}
       <button className="button button-dark button-wide" type="submit" disabled={pending || !configured}>{pending ? "Please wait…" : submitLabel}</button>
+      {mode === "signup" && <p className="auth-terms">By creating an account, you agree to our <Link href="/terms">Terms of Service</Link> and acknowledge our <Link href="/privacy">Privacy Policy</Link>. Purchases are subject to our <Link href="/refund-policy">Refund Policy</Link>.</p>}
       {mode === "login" && <Link className="auth-forgot" href="/forgot-password">Forgot password?</Link>}
       <p className="auth-switch">{mode === "login" ? <>New to Listingrowth? <Link href="/signup">Create an account</Link></> : mode === "signup" ? <>Already have an account? <Link href="/login">Sign in</Link></> : mode === "forgot" ? <>Remember it? <Link href="/login">Sign in</Link></> : <>Back to <Link href="/login">sign in</Link></>}</p>
     </form>
