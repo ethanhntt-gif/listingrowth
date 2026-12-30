@@ -1,0 +1,3 @@
+export default function ProjectsLoading() {
+  return <div className="dashboard-content projects-content" aria-busy="true" aria-label="Loading projects"><div className="dash-topline"><div><span className="dash-date">WORKSPACE</span><div className="project-skeleton skeleton-title" /><div className="project-skeleton skeleton-subtitle" /></div><div className="project-skeleton skeleton-button" /></div><div className="projects-grid projects-skeleton-grid">{[1, 2, 3].map((item) => <div className="project-skeleton-card" key={item}><div className="project-skeleton skeleton-logo" /><div className="project-skeleton skeleton-card-title" /><div className="project-skeleton skeleton-card-line" /><div className="project-skeleton skeleton-card-copy" /></div>)}</div></div>;
+}
